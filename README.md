@@ -4,8 +4,8 @@ A responsive HTML/CSS/JavaScript weather dashboard based on the supplied UI refe
 
 ## Run it
 
-1. Open `script.js`.
-2. Replace:
+1. Open `https://weatherapplicationwithapi.vercel.app/`.
+2. Or:
    `132b5cf797bd4b6fbe7164924260310`
    with your WeatherAPI.com API key.
 3. Run the folder through a local server. In VS Code, install/use **Live Server** and open `index.html`.
